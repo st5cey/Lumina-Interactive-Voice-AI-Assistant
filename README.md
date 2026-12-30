@@ -29,9 +29,10 @@ SpeechAssistant/
 ├── text_to_speech_engine.py      # Text-to-Speech (TTS) module
 ├── conversation.py               # History logging & intent evaluation
 ├── utils.py                      # Auxiliary helper functions
+├── Speech assistant report.docx  # Project report
 ├── requirements.txt              # Project dependency list
 ├── README.md                     # Project setup & user guide
-└── .gitignore                    # Excludes local secrets, environment, and history log
+└── .gitignore                    # Excludes local secrets and environment files
 
 ```
 
